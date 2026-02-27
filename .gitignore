@@ -1,0 +1,12 @@
+# Compilados / build
+*.class
+out/
+target/
+
+# IDEs
+.idea/
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
